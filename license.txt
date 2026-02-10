@@ -1,0 +1,26 @@
+XenoAtom Logo
+
+Copyright (c) 2026 XenoAtom
+
+Licensed under the Creative Commons Attribution-NoDerivatives 4.0 International
+License (CC BY-ND 4.0).
+
+You may share (copy and redistribute) this material in any medium or format for
+any purpose, even commercially, provided that you:
+
+- give appropriate credit,
+- provide a link to the license, and
+- indicate if changes were made.
+
+No derivatives: If you remix, transform, or build upon the material, you may
+not distribute the modified material.
+
+License links:
+
+- Human-readable summary: https://creativecommons.org/licenses/by-nd/4.0/
+- Full legal code: https://creativecommons.org/licenses/by-nd/4.0/legalcode
+
+Additional notice:
+
+This license does not grant trademark rights. “XenoAtom” and related marks may
+be protected as trademarks. Trademark use may require separate permission.
